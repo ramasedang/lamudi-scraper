@@ -1,0 +1,945 @@
+{
+    "@context": "https:\/\/schema.org",
+    "@type": "RealEstateListing",
+    "name": "        \n    Properti Dijual di Aceh\n...",
+    "description": "Daftar iklan properti dijual di Aceh. Harga termurah ? lokasi strategis. Bisa KPR ?? cicilan ringan ...",
+    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/",
+    "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": "1",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "Ferringhi Residence 2 Tipe E...",
+                    "description": "Ferringhi Residence 2 Tipe E merupakan tipe apartemen kondominium yang dilengkapi dengan 2 kamar tid...",
+                    "url": "https:\/\/www.lamudi.co.id\/proyek-baru\/ferringhi-residence-2\/ferringhi-residence-2-tipe-e-171403228239\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/1655b19c6dbf4a.jpg"
+                    ],
+                    "accommodationCategory": "Apartemen",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 2,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 115,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates"
+                    },
+                    "@id": "AP662A0E9A58A61ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "2",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "Dijual Kos Putri Per 1 unit untuk Investasi dekat Kampus UIN & U...",
+                    "description": "Siapa bilang ingin punya unit kos-kosan harus keluarin uang 1 milyaran? Ngga harus Dong Joeragan  Sp...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/dijual-kos-putri-per-1-unit-untuk-investasi-dekat-171947996292\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/0fc5538fe08124.jpg"
+                    ],
+                    "accommodationCategory": "Rumah Kosan",
+                    "numberOfBedrooms": 1,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 17,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5777,
+                        "longitude": 95.3622
+                    },
+                    "@id": "HO667D2E9AD5E98ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "3",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "Dijual Rumah Mewah Kawasan Kampus UIN & UNSYIAH Darussalam Banda...",
+                    "description": "kini di Kawasan strategis kampus Darussalam yang hanya 5 menitan aja ke Universitas Syiah Kuala dan ...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/dijual-rumah-mewah-kawasan-kampus-uin-unsyiah-daru-171947964133\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/dc0907e4f8842e.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 40,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5777,
+                        "longitude": 95.3622
+                    },
+                    "@id": "HO667D2D59D9FFAID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "4",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "Dijual Rumah Minimalis Kawasan Cot Iri dekat Ulee Kareng Banda A...",
+                    "description": "Kini di Kawasan Strategis Cot Iri yang hanya 5 Menit aja ke Simpang 7 Ulee Kareng, Joeragan Properti...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/dijual-rumah-minimalis-kawasan-cot-iri-dekat-ulee-171947865240\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/4c779a90b3d97b.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 40,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5507266,
+                        "longitude": 95.3494719
+                    },
+                    "@id": "HO667D297CB0B2BID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "5",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "Dijual Rumah Minimalis Mewah Area Strategis Kajhu Banda Aceh...",
+                    "description": "Kini telah hadir kembali Perumahan Minimalis Mewah Triputra Residence Kajhu yang menyediakan banyak ...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/dijual-rumah-minimalis-mewah-area-strategis-kajhu-171177090345\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/37fc5e416e9484.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 40,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates"
+                    },
+                    "@id": "HO658D319031669ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "6",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "LAMPOH DAYA RUMAH DIJUAL TIPE 138 LT 298 M FULL FUNISH...",
+                    "description": "Dijual Rumah Klasik Minimalis Bonus Full Furnish  Tipe 138  Tanah 298 m  3 KT 2 KM  Bonus Water Heat...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/lampoh-daya-rumah-dijual-tipe-138-lt-298-m-full-fu-172105361533\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/b2a9189de61bf9.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 3,
+                    "numberOfBathroomsTotal": 2,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 138,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Lampoh Daya Kel., Jaya Baru, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5249139,
+                        "longitude": 95.3128644
+                    },
+                    "@id": "HO669531AFBFA4EID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "7",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "MUARA DUA LHOSEUMAWE TANAH DIJUAL LUAS 6 HEKTAR COCOK UNTUK INVE...",
+                    "description": "Dijual Tanah Luas 6 hektar  Lokasi Gp Meunasah Mee Kandang Kecamatan Muara Dua Lhokseumawe Aceh Utar...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/lhokseumawe\/muara-dua-lhoseumawe-tanah-dijual-luas-6-hektar-co-172106292087\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/6db639a1691602.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Lhokseumawe Aceh",
+                        "streetAddress": "MEUNASAH MEE KADANG ",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.158941,
+                        "longitude": 97.028702
+                    },
+                    "@id": "LA6695290DD7512ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "8",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "Jual Rumah\/Tanah Di Singgah Mata Banda Aceh...",
+                    "description": "Hitung Tanah saja Siapa cepat pasti dapat. Lokasi Strategis, cocok untuk investasi Dan usaha apapun ...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/jual-rumah-tanah-di-singgah-mata-banda-aceh-168716406539\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/07948856b625e8.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 6,
+                    "numberOfBathroomsTotal": 4,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 226,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Singgah Mata Banda ACeh",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.534591,
+                        "longitude": 95.347015
+                    },
+                    "@id": "HO649014A152A8FID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "9",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "LAMDINGIN- Tanah dijual luas tanah 3.500 m ...",
+                    "description": "TANAH DIJUAL DENGAN LUAS 3.500 M  Lokasi: Lamdingin Kec. Kuta Alam Banda Aceh.  Harga 650 Rb\/M  Info...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/lamdingin-tanah-dijual-luas-tanah-3-500-m-169640855097\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/e9aa212cf89b2b.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Lamdingin Kel., Kuta Alam, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.564306,
+                        "longitude": 95.342748
+                    },
+                    "@id": "LA651D23E68DE54ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "10",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "MEUNASAH PAPEUN RUMAH DIJUAL TIPE 110 LUAS TANAH 180 M ULEE KARE...",
+                    "description": "DIJUAL: RUMAH AREA MEUNASAH PAPEUN  Lokasi : Meunasah Papeun Akses Dekat Jl.Kebun Raja Lamgugob - Ul...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/meunasah-papeun-rumah-dijual-tipe-110-luas-tanah-1-170470094756\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/314844a238b198.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 4,
+                    "numberOfBathroomsTotal": 2,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 110,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Meunasah Papeun Kel., Krueng Barona Jaya, Aceh Besar, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5507266,
+                        "longitude": 95.3494719
+                    },
+                    "@id": "HO659BAC13DCCDBID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "11",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "ALUE NAGA- Rumah Dijual Tipe 40 Luas tanah 110 M...",
+                    "description": "DIJUAL: RUMAH AREA ALUE NAGA  Lokasi : Alue Naga, Kec. Syiah Kuala, Kota Banda Aceh  Harga : Mulai 2...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/alue-naga-rumah-dijual-tipe-40-luas-tanah-110-m-169241325151\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/4b305b0b36079e.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 40,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Alue Naga Kel., Syiah Kuala, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.583184,
+                        "longitude": 95.36145
+                    },
+                    "@id": "HO64E02D438A342ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "12",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "DEKAT LAMDINGIN- Tanah Dijual Luas Tanah 4068 M...",
+                    "description": "Tanah dijual  Luas 4.068 (2 Kavling : 12x100 + 22x76)  Harga 700rb\/m   Lokasi  Jl Syiah Kuala dekat ...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/dekat-lamdingin-tanah-dijual-luas-tanah-4068-m-16925886234\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/9b2eaeaa5e2959.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Jalan Syiah Kuala, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.583184,
+                        "longitude": 95.36145
+                    },
+                    "@id": "LA64E2DA4F8189CID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "13",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "GP BAYU DEKAT BATOH RUMAH DIJUAL TIPE 45 LUAS TANAH 120 M...",
+                    "description": "Rumah Dijual Tipe 45 Luas Tanah 120 m 2 KT 1 KM  Lokasi Gp Bayu Dekat ke batoh Kec. Lueng Bata Banda...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/gp-bayu-dekat-batoh-rumah-dijual-tipe-45-luas-tana-172086922739\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/2900d311be7f87.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 45,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Bayu Kel., Darul Imarah, Aceh Besar, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5404101,
+                        "longitude": 95.3337801
+                    },
+                    "@id": "HO6692616BC654CID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "14",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "DEKAT PANGO RUMAH DIJUAL TIPE 251 LUAS TANAH 226 M & 397 M...",
+                    "description": "Dijual Rumah Mewah Minimalis Tipe 251  4 KT 3 KM  Luas Tanah 446 m 397 m   Lokasi Dekat Pango Ulee K...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/dekat-pango-rumah-dijual-tipe-251-luas-tanah-226-m-172105477868\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/608b73dfa7854c.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 4,
+                    "numberOfBathroomsTotal": 3,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 251,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Pango Raya Kel., Ulee Kareng, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5507266,
+                        "longitude": 95.3494719
+                    },
+                    "@id": "HO6695363A63CCBID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "15",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "IDI RAYEUK ACEH TIMUR TANAH DI JUAL LUAS 1.347 M...",
+                    "description": "TANAH DIJUAL DENGAN LUAS 1.347 M  Lokasi: Depan Hotel The Royal Idi Gp. Seuneubok Bacee Kec. Idi Ray...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/aceh-timur\/idi-rayeuk-aceh-timur-tanah-di-jual-luas-1-347-m-17047942335\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/3580153810bfe2.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Aceh Timur Aceh",
+                        "streetAddress": "Idi Rayeuk, Aceh Timur, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 4.839782,
+                        "longitude": 97.675776
+                    },
+                    "@id": "LA659D18792009BID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "16",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "GP MULIA- Tanah dijual luas Tanah 2.000 m...",
+                    "description": "TANAH DIJUAL DENGAN LUAS 2.000 M  Lokasi: Kampung Mulia Kec. Kuta Alam Banda Aceh   Harga 2 Jt\/M  In...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/gp-mulia-tanah-dijual-luas-tanah-2-000-m-169641196340\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/0518d2f7717631.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Mulia Kel., Kuta Alam, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.564306,
+                        "longitude": 95.342748
+                    },
+                    "@id": "LA651D313BA2F8FID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "17",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "LOKASI PREMIUM DEKAT JL MR. MOHD HASAN BATOH TANAH DIJUAL LUAS 4...",
+                    "description": "TANAH DIJUAL DENGAN LUAS 400 M  Lokasi: Dekat Jl. Mr mohd Hasan Batoh  Harga 2,2 Jt\/M NEGO  Info dan...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/lokasi-premium-dekat-jl-mr-mohd-hasan-batoh-tanah-170469163079\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/54440cd00923e3.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Jalan Mr Teuku Muhammad Hasan, Batoh Kel., Lueng Bata, Banda Aceh, 23246, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.534591,
+                        "longitude": 95.347015
+                    },
+                    "@id": "LA659B87AE1DA62ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "18",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "MATA IE- Tanah dijual dengan luas 1332 M...",
+                    "description": "TANAH DIJUAL DENGAN LUAS 1332 M  Lokasi: Mata ie Kec. Montasik Aceh Besar Aceh  Harga 280Jt  Info da...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/aceh-besar\/mata-ie-tanah-dijual-dengan-luas-1332-m-169389804754\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/c580804566aa38.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Aceh Besar Aceh",
+                        "streetAddress": "Mata Ie Kel., Montasik, Aceh Besar, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.46667,
+                        "longitude": 95.46667
+                    },
+                    "@id": "LA64F6D53F595B7ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "19",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "JEULINGKE- Rumah Minimalis modern Tipe 55 Luas Tanah 130 M...",
+                    "description": "For sale rumah minimalis modern Jeulingke  Cakep Banget RumahNyaa Tunggu apalagi yukk cek lokasi nya...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/jeulingke-rumah-minimalis-modern-tipe-55-luas-tana-169390226660\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/b19f1decfcc474.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 55,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Jeulingke Kel., Syiah Kuala, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.583184,
+                        "longitude": 95.36145
+                    },
+                    "@id": "HO64F6E5BA6751CID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "20",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "Dijual Rumah Minimalis Siap Bangun 3 Kamar Lokasi Jeulingke Band...",
+                    "description": "Dijual Rumah Minimalis Tipe 80 Tanah 210 m lokasi Gp Jeulingke Kec.Syiah Kuala Banda Aceh Harga 665j...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/dijual-rumah-minimalis-siap-bangun-3-kamar-lokasi-167975634514\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/87b55147c348b6.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 3,
+                    "numberOfBathroomsTotal": 2,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 80,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5774,
+                        "longitude": 95.3483
+                    },
+                    "@id": "HO641F0C394422DID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "21",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "DARUL IMARAH- Rumah dijual Tipe 45 Luas tanah 350 M...",
+                    "description": "DIJUAL: RUMAH AREA DARUL IMARAH  Lokasi Gp. lamcot Kec. Darul imarah Aceh Besar  Harga : Mulai 400 J...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/aceh-besar\/darul-imarah-rumah-dijual-tipe-45-luas-tanah-350-m-168845795142\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/f59fd2a75ca686.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 1,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 45,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Aceh Besar Aceh",
+                        "streetAddress": "Lamcot Kel., Darul Imarah, Aceh Besar, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.454299,
+                        "longitude": 95.314255
+                    },
+                    "@id": "HO64A3D2DF38442ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "22",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "LUENG BATA- Tanah di jual Luas Tanah 132 M...",
+                    "description": "TANAH DI JUAL DENGAN LUAS 132 M  Lokasi: Suka Damai Kec. Lueng Bata Banda Aceh  Cocok untuk bangun r...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/lueng-bata-tanah-di-jual-luas-tanah-132-m-169017389885\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/80c98863743dc3.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Sukadamai Kel., Lueng Bata, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5404101,
+                        "longitude": 95.3337801
+                    },
+                    "@id": "LA64BE01CACEE3CID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "23",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "BITAI JAYA BARU RUMAH DIJUAL TIPE 45 LUAS TANAH 100 M DALAM PROS...",
+                    "description": "DIJUAL: RUMAH AREA BITAI  Lokasi : Lokasi Desa Bitai Kecamatan Jaya Baru Kota Banda Aceh  Harga : 28...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/bitai-jaya-baru-rumah-dijual-tipe-45-luas-tanah-10-170485960698\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/9141358427e228.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 45,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Bitai Kel., Jaya Baru, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5355089,
+                        "longitude": 95.2971826
+                    },
+                    "@id": "HO659E17D62B3E3ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "24",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "Dekat Lampeuneurut Tanah dijual Harga Murah Luas 508 m (SHM)Aceh...",
+                    "description": "Dijual Tanah Kebun Luas 508 m Lokasi di kawasan Lampeuneurut Gampong Blang Kiree Kec.Darul Imarah Ac...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/aceh-besar\/dekat-lampeuneurut-tanah-dijual-harga-murah-luas-5-16795876363\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/66ca877c40337d.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Aceh Besar Aceh",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.454299,
+                        "longitude": 95.314255
+                    },
+                    "@id": "LA641C793406C86ID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "25",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "PUNGE BLANG CUT- Tanah Dijual Luas 800 M...",
+                    "description": "TANAH DIJUAL DENGAN LUAS 800 M  Lokasi: JL. Punge Blang Cut, Jaya Baru, Banda Aceh  Harga 2 Jt\/M  In...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/punge-blang-cut-tanah-dijual-luas-800-m-169224115324\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/ecfdf539bfd92e.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Jalan Punge Blang Cut, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5355089,
+                        "longitude": 95.2971826
+                    },
+                    "@id": "LA64DD8D013AD9DID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "26",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "REULOH- Tanah Dijual Luas Tanah 1.000 M...",
+                    "description": "TANAH DIJUAL DENGAN LUAS 1.000 M  Lokasi: Reuloh, Kec. Ingin Jaya, Kabupaten Aceh Besar  Harga 1,250...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/aceh-besar\/reuloh-tanah-dijual-luas-tanah-1-000-m-169216056065\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/29f8ca97a2c4f0.jpg"
+                    ],
+                    "accommodationCategory": "Tanah",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Aceh Besar Aceh",
+                        "streetAddress": "Reuloh Kel., Ingin Jaya, Aceh Besar, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.458431,
+                        "longitude": 95.419709
+                    },
+                    "@id": "LA64DC5230C7D9CID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "27",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "DARUL IMARAH- Dijual Rumah Tipe 48 luas tanah 120 m...",
+                    "description": "DIJUAL: RUMAH AREA DARUL IMARAH Lokasi Gp Lheublang Kec. Darul imarah Aceh Besar Harga : Mulai 280 J...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/aceh-besar\/darul-imarah-dijual-rumah-tipe-48-luas-tanah-120-m-168844507786\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/e990dda5ae147d.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 48,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Aceh Besar Aceh",
+                        "streetAddress": "Darul Imarah, Aceh Besar, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.454299,
+                        "longitude": 95.314255
+                    },
+                    "@id": "HO64A3A095C62FAID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "28",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "LAMJAME- Rumah Dijual Tipe 50 Luas Tanah 152 m...",
+                    "description": "DIJUAL: RUMAH AREA LAMJAME  Lokasi Lamjame Kec. Jaya Baru, Kota Banda Aceh  Harga : Mulai 420 Jt Tip...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/lamjame-rumah-dijual-tipe-50-luas-tanah-152-m-168843528550\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/6e01d82fd72649.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 2,
+                    "numberOfBathroomsTotal": 1,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 50,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Lamjamee Kel., Jaya Baru, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.5355089,
+                        "longitude": 95.2971826
+                    },
+                    "@id": "HO64A37A553A2DFID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "29",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "Dijual Toko 2 Pt3 Lt Uk 4x16 m Peunayong Kec  Kuta Alam  Banda A...",
+                    "description": "Dijual Toko 2 Pintu 3 Lantai  Uk. 4x16 m   Lokasi Gp. Laksana  dekat ke Jl. T. Panglima Polem Peunay...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/dijual-toko-2-pt3-lt-uk-4x16-m-peunayong-kec-kuta-169260823778\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/f466103dc8446d.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 6,
+                    "numberOfBathroomsTotal": 3,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 54,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Peunayong Kel., Kuta Alam, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.564306,
+                        "longitude": 95.342748
+                    },
+                    "@id": "HO64E326EDEFD6EID"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": "30",
+                "item": {
+                    "@type": "Accommodation",
+                    "name": "DIJUAL: RUMAH AREA KUTA ALAM  Lokasi : Gp Lamdingin Kec. Kuta Al...",
+                    "description": "DIJUAL: RUMAH AREA KUTA ALAM  Lokasi : Gp Lamdingin Kec. Kuta Alam Banda Aceh  Harga : 1,65 m Tipe :...",
+                    "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/banda-aceh\/dijual-rumah-area-kuta-alam-lokasi-gp-lamdingin-ke-169631731158\/",
+                    "image": [
+                        "https:\/\/static-id.lamudi.com\/static\/media\/bm9uZS9ub25l\/2x2x2x380x244\/ea0489c4937104.jpg"
+                    ],
+                    "accommodationCategory": "Rumah",
+                    "numberOfBedrooms": 4,
+                    "numberOfBathroomsTotal": 4,
+                    "floorSize": {
+                        "@type": "QuantitativeValue",
+                        "value": 200,
+                        "unitCode": "MTK"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Banda Aceh Aceh",
+                        "streetAddress": "Lamdingin Kel., Kuta Alam, Banda Aceh, Indonesia",
+                        "addressRegion": "Aceh",
+                        "addressCountry": "id"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 5.564306,
+                        "longitude": 95.342748
+                    },
+                    "@id": "HO651BBF7F3EAC0ID"
+                }
+            }
+        ],
+        "url": "https:\/\/www.lamudi.co.id\/jual\/aceh\/"
+    }
+}

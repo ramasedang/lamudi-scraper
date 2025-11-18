@@ -1,0 +1,21 @@
+# Core Framework
+SQLAlchemy==2.0.23
+sqlalchemy-utils==0.41.1
+
+# Web Scraping
+hrequests==0.10.3
+beautifulsoup4==4.12.2
+nodriver==0.31
+
+# Data Processing
+json-repair==0.25.2
+python-dateutil==2.8.2
+
+# Database Connection
+google-cloud-bigquery==3.13.0
+
+# Logging and Utilities
+requests==2.31.0
+
+# Async Support
+asyncio
